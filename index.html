@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Narendra Reddy | Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo"><span>Narendra</span></div>
+
+            <div class="links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <div class="contact-btn"><a href="#contact">Contact</a></div>
+            </div>
+
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+        </div>
+
+        <div class="dropdown">
+            <div class="links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="home">
+        <div class="main-container">
+            <div class="image" data-aos="zoom-in-right">
+                <img src="main.png" alt="Profile">
+            </div>
+
+            <div class="content">
+                <h1 data-aos="fade-left">Hey, I'm <span>Anumula Madhava Narendra Reddy</span></h1>
+
+                <div class="typewriter" data-aos="fade-right">I'm a <span></span></div>
+
+                <p data-aos="flip-up">
+                    Passionate Full Stack Developer skilled in Java, Python, Machine Learning and Cloud-based application development.
+                </p>
+
+                
+                <div class="social-links" data-aos="zoom-in">
+                    <a href="https://github.com/amnreddy" target="_blank"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://linkedin.com/in/am-narendra-reddy" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="mailto:anarendra0589@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+                    <a href="https://twitter.com/amnreddy2002" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+
+
+                <a href="https://drive.google.com/file/d/1l1EvPM8mxTU9Bq7bC_D7H284azGeAFn9/view?usp=sharing" download>
+                    <button data-aos="zoom-out-left">Download Resume</button>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <h2 data-aos="fade-up">About Me</h2>
+        <p data-aos="fade-up" data-aos-delay="200">
+            I am a full-stack developer with strong problem-solving skills and a passion for designing scalable, 
+            fault-tolerant applications. I love working with modern technologies like Java, React, Spring Boot, 
+            and AWS to deliver impactful digital solutions.
+        </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+        <h2 data-aos="fade-up">Technical Skills</h2>
+        <div class="skills-container">
+
+            <div class="skill" data-aos="zoom-in"><i class="fa-brands fa-java"></i> Java</div>
+            <div class="skill" data-aos="zoom-in"><i class="fa-solid fa-terminal"></i> Python</div>
+            <div class="skill" data-aos="zoom-in"><i class="fa-brands fa-html5"></i> HTML</div>
+            <div class="skill" data-aos="zoom-in"><i class="fa-brands fa-css3-alt"></i> CSS</div>
+            <div class="skill" data-aos="zoom-in"><i class="fa-brands fa-js"></i> JavaScript</div>
+            <div class="skill" data-aos="zoom-in"><i class="fa-brands fa-react"></i> React JS</div>
+            <div class="skill" data-aos="zoom-in"><i class="fa-solid fa-database"></i> MySQL</div>
+            <div class="skill" data-aos="zoom-in"><i class="fa-brands fa-aws"></i> AWS Cloud</div>
+
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+        <h2 data-aos="fade-up">Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="project-card" data-aos="flip-left">
+                <h3>Heart Disease Prediction System</h3>
+                <p>Machine Learning based system for early disease detection, deployed with Flask and PHP.</p>
+                <a href="https://github.com/amnreddy/Heart-Disease-Prediction.git" target="_blank">View Project</a>
+            </div>
+
+            <div class="project-card" data-aos="flip-up">
+                <h3>Bank Application System</h3>
+                <p>Core Java & MySQL console-based banking system with admin & user modules.</p>
+                <a href="#" target="_blank">View Code</a>
+            </div>
+
+            <div class="project-card" data-aos="flip-right">
+                <h3>Amazon Clone</h3>
+                <p>Responsive UI clone using HTML & CSS.</p>
+                <a href="#" target="_blank">View Live</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact-section">
+        <h2 data-aos="fade-up">Contact</h2>
+        <p data-aos="fade-up">Let's work together!</p>
+
+        <form data-aos="zoom-in">
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Email Address">
+            <textarea placeholder="Message"></textarea>
+            <button>Send Message</button>
+        </form>
+    </section>
+
+    <!-- SCRIPT -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>AOS.init({offset:0});</script>
+
+    <script>
+        function hamburg(){
+            document.querySelector(".dropdown").style.transform = "translateY(0px)";
+        }
+        function cancel(){
+            document.querySelector(".dropdown").style.transform = "translateY(-500px)";
+        }
+    </script>
+
+</body>
+</html>
